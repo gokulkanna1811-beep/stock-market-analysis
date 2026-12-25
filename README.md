@@ -4,7 +4,7 @@
 Which NSE stocks gave better returns than NIFTY 50 over 3 years, and at what risk?
 
 ## Tools
-Python, Pandas, yfinance, Matplotlib
+Python, Pandas,SQL (SQLite) yfinance, Matplotlib
 
 ## Steps
 1. Collected 3 years of data for 10 stocks and NIFTY 50
